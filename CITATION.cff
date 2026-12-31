@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the following article when using this code."
+type: software
+title: "vr-resilience"
+version: "1.0.0"
+repository-code: "https://github.com/leeminjae007/vr-resilience"
+license: Apache-2.0
+authors:
+  - family-names: Lee
+    given-names: Min Jae
+preferred-citation:
+  type: article
+  title: "Topological resilience of EEG-based functional networks during virtual reality-induced emotional states"
+  authors:
+    - family-names: Lee
+      given-names: Min Jae
+    - family-names: Wang
+      given-names: Gang
+    - family-names: Lee
+      given-names: Won Hee
+  journal: Frontiers in Human Neuroscience
+  volume: 20
+  year: 2026
+  doi: "10.3389/fnhum.2026.1777965"

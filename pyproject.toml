@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vr-resilience"
+version = "1.0.0"
+description = "Resilience of EEG functional networks during VR-induced emotional states"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = ["vreed"]
+
+[project.urls]
+Repository = "https://github.com/leeminjae007/vr-resilience"
+Paper = "https://doi.org/10.3389/fnhum.2026.1777965"
