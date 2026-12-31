@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 from scipy import fft, signal
 
-# Original half-open FFT bin indices. See docs/data.md for the frequency grid.
+# Half-open FFT bin ranges with a frequency spacing of 1000 / 1024 Hz.
 _BINS = {
     "delta": slice(0, 5),
     "theta": slice(5, 9),
