@@ -47,7 +47,7 @@ python -m vreed demo --out runs/demo
 
 Open `runs/demo/backbone_targeted.png` and `runs/demo/backbone_random.png` to compare the removal orders. The same folder contains the curves, statistical tables and run settings. Choose a new output directory for each run.
 
-For an interactive walkthrough, open [Resilience.ipynb](Resilience.ipynb) in Jupyter with the same environment. The [earlier notebook](archive/Resilience.ipynb) preserves the source cells from the original VR-EEG repository, with stored outputs removed.
+For an interactive walkthrough, open [Resilience.ipynb](Resilience.ipynb) in Jupyter with the same environment.
 
 ## Run the study analysis
 
@@ -65,12 +65,6 @@ python -m vreed run --data ../VREED --cached --bands alpha --methods backbone ms
 ```
 
 **Reproducibility notes.** The archived analysis added strong connections to the spanning tree. Use `backbone` for that graph, `mst` for the tree alone and `topk` for proportional thresholding. The current pipeline uses participant IDs for paired AUC estimates. The [analysis guide](docs/analysis.md) explains the earlier grouping approximation, the scope of FDR correction and validation against saved results.
-
-## Tests
-
-```bash
-python -m unittest discover -s tests -v
-```
 
 ## Citation
 
